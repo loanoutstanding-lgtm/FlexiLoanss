@@ -1,0 +1,48 @@
+{
+  "borrower_id": "NISHANT-SIKKA-110031",
+  "personal_details": {
+    "first_name": "Nishant",
+    "last_name": "Sikka",
+    "fathers_name": "Mr. Ashok Kumar Sikka",
+    "date_of_birth": "1985-07-22",
+    "pan": "XXXXX4334X",
+    "aadhar": "XXXX-XXXX-6935"
+  },
+  "contact_details": {
+    "email": "Nishantsikka14@gmail.com",
+    "phone": "+91-XXXXXXX401",
+    "alternate_phone": "+91-XXXXXXX401"
+  },
+  "address": {
+    "street": "IX/6620, Nehru Gali",
+    "area": "Gandhi Nagar",
+    "city": "Delhi",
+    "state": "Delhi",
+    "postal_code": "110031",
+    "country": "India"
+  },
+  "employment_details": {
+    "employment_type": "Salaried",
+    "designation": "Senior Manager",
+    "company_name": "Technology Solutions Ltd.",
+    "monthly_income": "₹75,000/-"
+  },
+  "bank_details": {
+    "bank_name": "HDFC Bank",
+    "account_number": "XXXXX2404",
+    "ifsc_code": "HDFC00002455",
+    "account_type": "Savings"
+  },
+  "loan_details": {
+    "principal_amount": 219870,
+    "monthly_interest_rate": 0.05,
+    "tenure_months": 36,
+    "emi_amount": 16490,
+    "emis_paid": 1,
+    "days_outstanding": 516
+  },
+  "kyc_status": "VERIFIED",
+  "credit_score": 450,
+  "customer_since": "2024-12-15",
+  "outstanding_since_days": 516
+}
